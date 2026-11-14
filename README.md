@@ -4,7 +4,7 @@
 > original submitted PDFs, and archived drafts. It keeps the sanitized idea
 > brief, fact-check notes, slide copy, and submission workflow notes.
 
-- Blog retrospective: <https://softkleenex.github.io/coding_training/kaggle/hlftc>
+- Blog retrospective: <https://softkleenex.github.io/posts/hlftc/>
 - GitHub repository: <https://github.com/softkleenex/hlftc>
 
 > **지원분야**: AI
@@ -123,6 +123,6 @@ LifeTwin AI - HELLO 앱 기반 건강-금융 통합 디지털 트윈 자산관�
 
 ## Blog
 
-- Blog note: [한화생명 미래금융인재 공모전 - LifeTwin AI](https://softkleenex.github.io/coding_training/kaggle/hlftc)
+- Blog note: [한화생명 미래금융인재 공모전 - LifeTwin AI](https://softkleenex.github.io/posts/hlftc/)
 
 <!-- BLOG-URL:END -->
