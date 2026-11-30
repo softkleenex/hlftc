@@ -18,7 +18,6 @@
 HLFTC/
 ├── 제출용/                              ← 제출 파일
 │   ├── AI_이상재_*_LifeTwin_AI.pdf      ← 제출 PDF (265KB)
-│   ├── SUBMISSION_INFO.md               ← 제출 가이드
 │   ├── VIDEO_SCRIPT.md                  ← 5분 발표 스크립트
 │   └── presentation.html                ← HTML 원본
 │
